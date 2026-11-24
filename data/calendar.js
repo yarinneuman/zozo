@@ -1,32 +1,16 @@
 /* Zozo — earnings & Fed calendar. Written automatically by tools/brief.mjs. */
 window.ZOZO = window.ZOZO || {};
 ZOZO.calendar = {
- "updatedAt": "2026-11-23T17:28:40+02:00",
- "weekOf": "2026-11-23",
+ "updatedAt": "2026-11-24T17:22:20+02:00",
+ "weekOf": "2026-11-24",
  "events": [
-  {
-   "at": "2026-11-23T00:00:00+03:00",
-   "allDay": true,
-   "kind": "earnings",
-   "ticker": "CRWD",
-   "title": "CrowdStrike Holdings Inc. (דוחות רבעון)",
-   "important": true
-  },
-  {
-   "at": "2026-11-23T00:00:00+03:00",
-   "allDay": true,
-   "kind": "earnings",
-   "ticker": "HPE",
-   "title": "Hewlett Packard Enterprise Company (דוחות רבעון)",
-   "important": false
-  },
   {
    "at": "2026-11-24T00:00:00+03:00",
    "allDay": true,
    "kind": "earnings",
    "ticker": "DELL",
    "title": "Dell Technologies Inc. (דוחות רבעון)",
-   "important": false
+   "important": true
   },
   {
    "at": "2026-11-24T00:00:00+03:00",
@@ -61,10 +45,18 @@ ZOZO.calendar = {
    "important": false
   },
   {
+   "at": "2026-12-01T00:00:00+03:00",
+   "allDay": true,
+   "kind": "earnings",
+   "ticker": "MRVL",
+   "title": "Marvell Technology Inc. (דוחות רבעון)",
+   "important": false
+  },
+  {
    "at": "2026-12-10T04:59:00+00:00",
    "allDay": true,
    "kind": "fed",
-   "title": "החלטת ריבית דצמבר (הימורים: החזקה 3.8%, העלאה 95.5%, הורדה 0.5%)",
+   "title": "החלטת ריבית דצמבר (הימורים: החזקה 3.5%, העלאה 95.9%, הורדה 0.4%)",
    "important": true,
    "source": {
     "name": "Polymarket",
