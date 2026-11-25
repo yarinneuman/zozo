@@ -2,148 +2,148 @@
 window.ZOZO = window.ZOZO || {};
 ZOZO.brief = {
  "auto": true,
- "updatedAt": "2026-11-24T17:22:20+02:00",
+ "updatedAt": "2026-11-25T17:03:09+02:00",
  "edition": "יומי",
- "headline": "ה-S&P 500 ירד 0.70%; הסקטור המוביל: <em>בריאות</em>",
- "thesis": "ה-S&P 500 ירד 0.70% ל-7,186.60, הנאסד״ק ירד 1.66% (נתוני 2026-11-24). הסקטור החזק: בריאות (+2.21%). החלש: טכנולוגיה (-3.49%). מדד הפחד והחמדנות של CNN: 17.6 (פחד קיצוני). רצף ימים אדומים ב-SPY: 7. התדריך נוצר אוטומטית מנתוני שוק ציבוריים, בלי ניתוח אנושי.",
+ "headline": "ה-S&P 500 ירד 2.08%; הסקטור המוביל: <em>אנרגיה</em>",
+ "thesis": "ה-S&P 500 ירד 2.08% ל-7,051.63, הנאסד״ק ירד 2.91% (נתוני 2026-11-25). הסקטור החזק: אנרגיה (+0.23%). החלש: טכנולוגיה (-3.77%). מדד הפחד והחמדנות של CNN: 8.8 (פחד קיצוני). רצף ימים אדומים ב-SPY: 0. התדריך נוצר אוטומטית מנתוני שוק ציבוריים, בלי ניתוח אנושי.",
  "bottomLine": [
-  "ה-S&P 500 ירד 0.70% ל-7,186.60, הנאסד״ק ירד 1.66% (נתוני 2026-11-24).",
-  "רוחב השוק: 1827 מניות עלו מול 1225 שירדו מתוך 3078 שנבדקו.",
-  "הסקטור החזק: בריאות (+2.21%). החלש: טכנולוגיה (-3.49%).",
-  "מדד הפחד והחמדנות של CNN: 17.6 (פחד קיצוני). רצף ימים אדומים ב-SPY: 7.",
-  "תשואת 10 שנים 4.92%, נפט WTI $81.33, VIX 26.98."
+  "ה-S&P 500 ירד 2.08% ל-7,051.63, הנאסד״ק ירד 2.91% (נתוני 2026-11-25).",
+  "רוחב השוק: 574 מניות עלו מול 2484 שירדו מתוך 3081 שנבדקו.",
+  "הסקטור החזק: אנרגיה (+0.23%). החלש: טכנולוגיה (-3.77%).",
+  "מדד הפחד והחמדנות של CNN: 8.8 (פחד קיצוני). רצף ימים אדומים ב-SPY: 0.",
+  "תשואת 10 שנים 4.82%, נפט WTI $83.12, VIX 34.95."
  ],
  "snapshot": [
   {
    "k": "S&P 500",
-   "v": "7,186.60",
-   "c": "−0.70%",
+   "v": "7,051.63",
+   "c": "−2.08%",
    "dir": "down"
   },
   {
    "k": "נאסד״ק",
-   "v": "23,690.58",
-   "c": "−1.66%",
+   "v": "23,043.37",
+   "c": "−2.91%",
    "dir": "down"
   },
   {
    "k": "דאו ג׳ונס",
-   "v": "49,749.22",
-   "c": "+0.31%",
-   "dir": "up"
+   "v": "49,325.73",
+   "c": "−1.39%",
+   "dir": "down"
   },
   {
    "k": "ראסל 2000",
-   "v": "2,681.93",
-   "c": "+0.46%",
-   "dir": "up"
+   "v": "2,623.93",
+   "c": "−2.27%",
+   "dir": "down"
   },
   {
    "k": "VIX",
-   "v": "26.98",
-   "c": "+1.35%",
+   "v": "34.95",
+   "c": "+32.59%",
    "dir": "up"
   },
   {
    "k": "תשואה 10 שנים",
-   "v": "4.92%",
-   "c": "+0 נ״ב",
-   "dir": "flat"
-  },
-  {
-   "k": "מדד הדולר",
-   "v": "103.83",
-   "c": "−0.47%",
+   "v": "4.82%",
+   "c": "−9 נ״ב",
    "dir": "down"
   },
   {
+   "k": "מדד הדולר",
+   "v": "103.90",
+   "c": "+0.08%",
+   "dir": "up"
+  },
+  {
    "k": "נפט WTI",
-   "v": "$81.33",
-   "c": "+1.45%",
+   "v": "$83.12",
+   "c": "+1.30%",
    "dir": "up"
   },
   {
    "k": "נפט ברנט",
-   "v": "$87.85",
-   "c": "+1.35%",
+   "v": "$89.75",
+   "c": "+1.09%",
    "dir": "up"
   },
   {
    "k": "זהב",
-   "v": "$3,608.40",
-   "c": "−1.18%",
+   "v": "$3,486.90",
+   "c": "−2.90%",
    "dir": "down"
   },
   {
    "k": "ביטקוין",
-   "v": "$59,622",
-   "c": "−2.60%",
+   "v": "$58,224",
+   "c": "−2.55%",
    "dir": "down"
   },
   {
    "k": "דולר/שקל",
-   "v": "3.345",
-   "c": "+1.26%",
+   "v": "3.376",
+   "c": "+0.98%",
    "dir": "up"
   },
   {
    "k": "ת״א 35",
-   "v": "3,851.48",
-   "c": "−0.75%",
+   "v": "3,784.58",
+   "c": "−1.63%",
    "dir": "down"
   }
  ],
  "changes": [
   {
    "topic": "פחד/חמדנות (יום קודם)",
-   "from": "17",
-   "to": "17.6"
+   "from": "17.4",
+   "to": "8.8"
   },
   {
    "topic": "פחד/חמדנות (שבוע)",
-   "from": "26",
-   "to": "17.6"
+   "from": "29.9",
+   "to": "8.8"
   }
  ],
  "ai": [
   {
-   "title": "מניות אנתרורופיות נופלות מתחת ל-83 דולר, אך האנליסטים עדיין חיוביים",
+   "title": "טראמפ פתוח לחנינה לג'נסן הואנג במידת הצורך: New Post",
    "body": "כותרת מתורגמת אוטומטית. המקור באנגלית בקישור.",
    "tickers": [],
    "source": {
     "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/24/anthropic-stock-ipo-price.html",
-    "date": "2026-11-24"
+    "url": "https://www.cnbc.com/2026/11/25/trump-huang-pardon-politics.html",
+    "date": "2026-11-25"
    }
   },
   {
-   "title": "ניה החזירה את ג'נסן הואנג בחזרה. אבל החקירות לא נגמרות",
+   "title": "מה המשמעות של החזרה של ג'נסן הואנג עבור קולט קרס",
    "body": "כותרת מתורגמת אוטומטית. המקור באנגלית בקישור.",
    "tickers": [],
    "source": {
     "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-ceo-return.html",
-    "date": "2026-11-24"
+    "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-returns-colette-kress-cfo.html",
+    "date": "2026-11-25"
    }
   },
   {
-   "title": "אותות מצטרפים ל-United Airlines, הבנקים בהגבלת סוכני בינה מלאכותית על סיכוני לקוחות",
+   "title": "ג'נסן הואנג אומר לצוות ש-Nvidia אינה זקוקה לתוכנית רצף",
    "body": "כותרת מתורגמת אוטומטית. המקור באנגלית בקישור.",
    "tickers": [],
    "source": {
     "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/24/signal-airlines-banks-ai-limit.html",
-    "date": "2026-11-24"
+    "url": "https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-employee-meeting.html",
+    "date": "2026-11-25"
    }
   },
   {
-   "title": "מניות Nvidia נופלות על 5% לאחר העצרת של הואנג באבק",
+   "title": "חזרה Nvidia של ג'נסן הואנג מראה כי מירוץ בינה מלאכותית בארה\"ב-סין הוא בערך יותר מאשר צ'יפס.",
    "body": "כותרת מתורגמת אוטומטית. המקור באנגלית בקישור.",
    "tickers": [],
    "source": {
     "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/24/nvidia-stock-jensen-huang-return.html",
-    "date": "2026-11-24"
+    "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
+    "date": "2026-11-25"
    }
   }
  ],
@@ -151,54 +151,54 @@ ZOZO.brief = {
   "fedwatch": {
    "meeting": "דצמבר",
    "cut": 0.4,
-   "hold": 3.5,
-   "hike": 95.9
+   "hold": 4.2,
+   "hike": 95.8
   },
   "polymarket": {
    "cut": 0.4,
-   "hold": 3.5,
-   "hike": 95.9,
+   "hold": 4.2,
+   "hike": 95.8,
    "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632"
   },
   "items": [
    {
-    "title": "ג'ון וויליאמס מציין כי שיעורי ריבית גבוהים יותר עשויים \"למשך זמן\" לטפל באינפלציה",
+    "title": "גם מחיר הצעצועים עולה. כיצד אמריקאים מדרגים תוכניות נופש",
     "body": "כותרת מתורגמת אוטומטית. המקור באנגלית בקישור.",
     "tickers": [],
     "source": {
      "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html",
-     "date": "2026-11-24"
+     "url": "https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html",
+     "date": "2026-11-25"
     }
    },
    {
-    "title": "למה צרפת נמצאת בסיכון למיתון - ומה יכול למנוע את זה",
+    "title": "חזרה Nvidia של ג'נסן הואנג מראה כי מירוץ בינה מלאכותית בארה\"ב-סין הוא בערך יותר מאשר צ'יפס.",
     "body": "כותרת מתורגמת אוטומטית. המקור באנגלית בקישור.",
     "tickers": [],
     "source": {
      "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/11/24/france-recession-risk-pmi.html",
-     "date": "2026-11-24"
+     "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
+     "date": "2026-11-25"
     }
    },
    {
-    "title": "עובדים בסטארט-אפ הרובוטי הנחשק של אריק טראמפ מאבדים את היתרונות הבריאותיים כמו מהירויות הכסף של החברה",
+    "title": "מדד האינפלציה המועדף של פד הידרדר ל-3.8% באוקטובר, והעלה את 2027 הנתחים של הבנק המרכזי",
     "body": "כותרת מתורגמת אוטומטית. המקור באנגלית בקישור.",
     "tickers": [],
     "source": {
      "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/11/22/foundation-future-industries-health-benefits-payroll-base-group.html",
-     "date": "2026-11-24"
+     "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
+     "date": "2026-11-25"
     }
    },
    {
-    "title": "פיטרסון: הנה מה שעומד מאחורי ג'נסן הואנג מגלה על טראמפ ועל סין",
+    "title": "שם הסרטון: Nvidia Whiplash Test Kevin Warsh's Push to Read Market Identity",
     "body": "כותרת מתורגמת אוטומטית. המקור באנגלית בקישור.",
     "tickers": [],
     "source": {
      "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-trump-bessent-china.html",
-     "date": "2026-11-23"
+     "url": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
+     "date": "2026-11-25"
     }
    }
   ]
@@ -206,43 +206,43 @@ ZOZO.brief = {
  "voices": [],
  "israel": [
   {
-   "title": "מגמה מעורבת בתל אביב; הדולר מזנק ביותר מ-1%",
+   "title": "הנאסד\"ק צונח ביותר מ-4% בהובלת מניות ה-AI; אנבידיה ואנתרופיק נופלות",
    "body": "",
    "tickers": [],
    "source": {
     "name": "גלובס",
-    "url": "https://www.globes.co.il/news/article.aspx?did=1001564573#utm_source=RSS",
-    "date": "2026-11-24"
+    "url": "https://www.globes.co.il/news/article.aspx?did=1001564802#utm_source=RSS",
+    "date": "2026-11-25"
    }
   },
   {
-   "title": "וול סטריט מאבדת גובה: נאסד\"ק יורד ב-2%, אנבידיה ואנתרופיק צונחות",
+   "title": "ירידות בבורסת תל אביב; נורסטאר של כצמן מתרסקת ב-60%",
    "body": "",
    "tickers": [],
    "source": {
     "name": "גלובס",
-    "url": "https://www.globes.co.il/news/article.aspx?did=1001564599#utm_source=RSS",
-    "date": "2026-11-24"
+    "url": "https://www.globes.co.il/news/article.aspx?did=1001564769#utm_source=RSS",
+    "date": "2026-11-25"
    }
   },
   {
-   "title": "שתי החברות שחתמו על עסקאות חשמל בכמעט מיליארד שקל",
+   "title": "בדרך לביצוע רכישות? תאת מגייסת 139 מיליון דולר ממוסדיים ישראלים",
    "body": "",
    "tickers": [],
    "source": {
     "name": "גלובס",
-    "url": "https://www.globes.co.il/news/article.aspx?did=1001564688#utm_source=RSS",
-    "date": "2026-11-24"
+    "url": "https://www.globes.co.il/news/article.aspx?did=1001564952#utm_source=RSS",
+    "date": "2026-11-25"
    }
   },
   {
-   "title": "מהונאות פיננסיות ועד גביית יתר: הכשלים שעלו לבנקים 60 מיליון שקל",
+   "title": "מניית חברת התוכנה התרסקה ב-98%. עכשיו המנכ\"ל עוזב",
    "body": "",
    "tickers": [],
    "source": {
-    "name": "TheMarker",
-    "url": "https://www.themarker.com/markets/2026-11-24/ty-article/.premium/000001a2-0d96-d8a8-afea-1dd7abfa0000",
-    "date": "2026-11-24"
+    "name": "גלובס",
+    "url": "https://www.globes.co.il/news/article.aspx?did=1001564943#utm_source=RSS",
+    "date": "2026-11-25"
    }
   }
  ],
@@ -250,6 +250,14 @@ ZOZO.brief = {
   {
    "name": "CNBC",
    "url": "https://www.cnbc.com"
+  },
+  {
+   "name": "Federal Reserve",
+   "url": "https://www.federalreserve.gov"
+  },
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com"
   },
   {
    "name": "גלובס",
@@ -260,12 +268,12 @@ ZOZO.brief = {
    "url": "https://www.themarker.com"
   },
   {
-   "name": "CoinDesk",
-   "url": "https://www.coindesk.com"
-  },
-  {
    "name": "The Block",
    "url": "https://www.theblock.co"
+  },
+  {
+   "name": "CoinDesk",
+   "url": "https://www.coindesk.com"
   },
   {
    "name": "Axios",
