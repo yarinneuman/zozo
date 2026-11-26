@@ -1,17 +1,9 @@
 /* Zozo — earnings & Fed calendar. Written automatically by tools/brief.mjs. */
 window.ZOZO = window.ZOZO || {};
 ZOZO.calendar = {
- "updatedAt": "2026-11-25T17:03:09+02:00",
- "weekOf": "2026-11-25",
+ "updatedAt": "2026-11-26T16:33:28+02:00",
+ "weekOf": "2026-11-26",
  "events": [
-  {
-   "at": "2026-11-25T00:00:00+03:00",
-   "allDay": true,
-   "kind": "earnings",
-   "ticker": "DE",
-   "title": "Deere & Company (דוחות רבעון)",
-   "important": false
-  },
   {
    "at": "2026-12-01T00:00:00+03:00",
    "allDay": true,
@@ -53,10 +45,34 @@ ZOZO.calendar = {
    "important": false
   },
   {
+   "at": "2026-12-03T00:00:00+03:00",
+   "allDay": true,
+   "kind": "earnings",
+   "ticker": "RY",
+   "title": "Royal Bank Of Canada (דוחות רבעון)",
+   "important": true
+  },
+  {
+   "at": "2026-12-03T00:00:00+03:00",
+   "allDay": true,
+   "kind": "earnings",
+   "ticker": "TD",
+   "title": "Toronto Dominion Bank (The) (דוחות רבעון)",
+   "important": false
+  },
+  {
+   "at": "2026-12-03T00:00:00+03:00",
+   "allDay": true,
+   "kind": "earnings",
+   "ticker": "CM",
+   "title": "Canadian Imperial Bank of Commerce (דוחות רבעון)",
+   "important": false
+  },
+  {
    "at": "2026-12-10T04:59:00+00:00",
    "allDay": true,
    "kind": "fed",
-   "title": "החלטת ריבית דצמבר (הימורים: החזקה 4.2%, העלאה 95.8%, הורדה 0.4%)",
+   "title": "החלטת ריבית דצמבר (הימורים: החזקה 3.9%, העלאה 95.7%, הורדה 0.5%)",
    "important": true,
    "source": {
     "name": "Polymarket",
