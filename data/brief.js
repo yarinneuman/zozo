@@ -2,203 +2,203 @@
 window.ZOZO = window.ZOZO || {};
 ZOZO.brief = {
  "auto": true,
- "updatedAt": "2026-11-26T16:33:28+02:00",
+ "updatedAt": "2026-11-30T18:17:59+02:00",
  "edition": "יומי",
- "headline": "ה-S&P 500 ירד 0.25%; הסקטור המוביל: <em>חומרים</em>",
- "thesis": "ה-S&P 500 ירד 0.25% ל-7,182.78, הנאסד״ק ירד 0.62% (נתוני 2026-11-25). הסקטור החזק: חומרים (+2.4%). החלש: תקשורת (-0.73%). מדד הפחד והחמדנות של CNN: 15 (פחד קיצוני). רצף ימים אדומים ב-SPY: 0. התדריך נוצר אוטומטית מנתוני שוק ציבוריים, בלי ניתוח אנושי.",
+ "headline": "ה-S&P 500 עלה 0.60%; הסקטור המוביל: <em>תקשורת</em>",
+ "thesis": "ה-S&P 500 עלה 0.60% ל-7,341.11, הנאסד״ק עלה 1.09% (נתוני 2026-11-30). הסקטור החזק: תקשורת (+3.32%). החלש: צריכה בסיסית (-1.66%). מדד הפחד והחמדנות של CNN: 31.1 (פחד). רצף ימים אדומים ב-SPY: 0. התדריך נוצר אוטומטית מנתוני שוק ציבוריים, בלי ניתוח אנושי.",
  "bottomLine": [
-  "ה-S&P 500 ירד 0.25% ל-7,182.78, הנאסד״ק ירד 0.62% (נתוני 2026-11-25).",
-  "רוחב השוק: 2158 מניות עלו מול 892 שירדו מתוך 3095 שנבדקו.",
-  "הסקטור החזק: חומרים (+2.4%). החלש: תקשורת (-0.73%).",
-  "מדד הפחד והחמדנות של CNN: 15 (פחד קיצוני). רצף ימים אדומים ב-SPY: 0.",
-  "תשואת 10 שנים 4.85%, נפט WTI $84.79, VIX 27.07."
+  "ה-S&P 500 עלה 0.60% ל-7,341.11, הנאסד״ק עלה 1.09% (נתוני 2026-11-30).",
+  "רוחב השוק: 1229 מניות עלו מול 1844 שירדו מתוך 3095 שנבדקו.",
+  "הסקטור החזק: תקשורת (+3.32%). החלש: צריכה בסיסית (-1.66%).",
+  "מדד הפחד והחמדנות של CNN: 31.1 (פחד). רצף ימים אדומים ב-SPY: 0.",
+  "תשואת 10 שנים 4.98%, נפט WTI $84.05, VIX 23.11."
  ],
  "snapshot": [
   {
    "k": "S&P 500",
-   "v": "7,182.78",
-   "c": "−0.25%",
-   "dir": "down"
+   "v": "7,341.11",
+   "c": "+0.60%",
+   "dir": "up"
   },
   {
    "k": "נאסד״ק",
-   "v": "23,585.80",
-   "c": "−0.62%",
-   "dir": "down"
+   "v": "24,392.65",
+   "c": "+1.09%",
+   "dir": "up"
   },
   {
    "k": "דאו ג׳ונס",
-   "v": "50,182.95",
-   "c": "+0.33%",
+   "v": "50,899.68",
+   "c": "+0.25%",
    "dir": "up"
   },
   {
    "k": "ראסל 2000",
-   "v": "2,704.06",
-   "c": "+0.71%",
-   "dir": "up"
+   "v": "2,744.38",
+   "c": "−0.22%",
+   "dir": "down"
   },
   {
    "k": "VIX",
-   "v": "27.07",
-   "c": "−4.31%",
+   "v": "23.11",
+   "c": "−2.94%",
    "dir": "down"
   },
   {
    "k": "תשואה 10 שנים",
-   "v": "4.85%",
-   "c": "−6 נ״ב",
-   "dir": "down"
+   "v": "4.98%",
+   "c": "+4 נ״ב",
+   "dir": "up"
   },
   {
    "k": "מדד הדולר",
-   "v": "103.63",
-   "c": "−0.03%",
-   "dir": "down"
+   "v": "104.50",
+   "c": "+0.47%",
+   "dir": "up"
   },
   {
    "k": "נפט WTI",
-   "v": "$84.79",
-   "c": "+1.33%",
+   "v": "$84.05",
+   "c": "+1.17%",
    "dir": "up"
   },
   {
    "k": "נפט ברנט",
-   "v": "$91.53",
-   "c": "+0.98%",
+   "v": "$89.28",
+   "c": "+1.40%",
    "dir": "up"
   },
   {
    "k": "זהב",
-   "v": "$3,602.10",
-   "c": "+1.05%",
-   "dir": "up"
+   "v": "$3,667.00",
+   "c": "−0.04%",
+   "dir": "down"
   },
   {
    "k": "ביטקוין",
-   "v": "$60,711",
-   "c": "+0.55%",
-   "dir": "up"
+   "v": "$59,064",
+   "c": "−1.48%",
+   "dir": "down"
   },
   {
    "k": "דולר/שקל",
-   "v": "3.306",
-   "c": "−1.38%",
+   "v": "3.279",
+   "c": "−1.30%",
    "dir": "down"
   },
   {
    "k": "ת״א 35",
-   "v": "3,900.30",
-   "c": "+2.85%",
+   "v": "3,976.64",
+   "c": "+0.90%",
    "dir": "up"
   }
  ],
  "changes": [
   {
    "topic": "פחד/חמדנות (יום קודם)",
-   "from": "15.2",
-   "to": "15"
+   "from": "24.9",
+   "to": "31.1"
   },
   {
    "topic": "פחד/חמדנות (שבוע)",
-   "from": "15.9",
-   "to": "15"
+   "from": "14.9",
+   "to": "31.1"
   }
  ],
  "ai": [
   {
-   "title": "מניות גלובליות מתאספות כאשר משקיעים מפיצים את המכסים של ארה\"ב ו- AI Jitters ל-\"דגים עבור עסקאות\"",
+   "title": "Nvidia מחזקת את בקרת יצוא השבבים של AI, כמו ג'נסן הואנג ראש הקונגרס",
    "body": "כותרת מתורגמת אוטומטית. המקור באנגלית בקישור.",
    "tickers": [],
    "source": {
     "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/26/stock-markets-today-.html",
-    "date": "2026-11-26"
+    "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
+    "date": "2026-11-30"
    }
   },
   {
-   "title": "לאמריקה הלטינית יש את הנחושת והאנרגיה של ה-AI Build-out. תשתיות הן המבחן",
+   "title": "מעכבים את מודל הבינה המלאכותית הבא שלה, כמו Amodei קורא חוקים להאט את הגבול",
    "body": "כותרת מתורגמת אוטומטית. המקור באנגלית בקישור.",
    "tickers": [],
    "source": {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/26/latin-america-copper-energy-ai-investment.html",
-    "date": "2026-11-26"
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+    "date": "2026-11-30"
    }
   },
   {
-   "title": "לקחת על Starlink: מפעל הלווין הגדול ביותר באירופה נפתח במטרה ליריב מאסק",
+   "title": "ג'יגהביטה של טייוואן אומרת כי שרת Nvidia בסין נשלחה למלזיה",
    "body": "כותרת מתורגמת אוטומטית. המקור באנגלית בקישור.",
    "tickers": [],
    "source": {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/26/starlink-satellites-aerospacelab-factory-belgium.html",
-    "date": "2026-11-26"
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+    "date": "2026-11-30"
    }
   },
   {
-   "title": "רובוטים יכולים לעשות מטלות בית בתוך 1-2 שנים בלבד, אומרת חברת EV הסינית.",
+   "title": "עיכובים אנתרוטרופיים הבאים מודל AI לפני אימון עד ינואר, Amodei אומר בפוסט בטיחותי חדש",
    "body": "כותרת מתורגמת אוטומטית. המקור באנגלית בקישור.",
    "tickers": [],
    "source": {
     "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html",
-    "date": "2026-11-26"
+    "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+    "date": "2026-11-30"
    }
   }
  ],
  "macro": {
   "fedwatch": {
    "meeting": "דצמבר",
-   "cut": 0.5,
-   "hold": 3.9,
-   "hike": 95.7
+   "cut": 0.3,
+   "hold": 2.2,
+   "hike": 97.7
   },
   "polymarket": {
-   "cut": 0.5,
-   "hold": 3.9,
-   "hike": 95.7,
+   "cut": 0.3,
+   "hold": 2.2,
+   "hike": 97.7,
    "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632"
   },
   "items": [
    {
-    "title": "שבבים Semiconductor הם הנפט החדש. הנה למה",
+    "title": "ביל אקרמן רואה \"ריצה בולים\" כדי לסיים 2026",
     "body": "כותרת מתורגמת אוטומטית. המקור באנגלית בקישור.",
     "tickers": [],
     "source": {
      "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html",
-     "date": "2026-11-26"
+     "url": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
+     "date": "2026-11-30"
     }
    },
    {
-    "title": "איומים על מכס ארה\"ב מציבים לחץ על שותפים לחתום על עסקאות סחר",
+    "title": "כלכלת הודו מרחיבה 7.9%, מה שהופך מקום לטיול בנקאי מרכזי",
     "body": "כותרת מתורגמת אוטומטית. המקור באנגלית בקישור.",
     "tickers": [],
     "source": {
      "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html",
-     "date": "2026-11-26"
+     "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+     "date": "2026-11-30"
     }
    },
    {
-    "title": "רובוטים יכולים לעשות מטלות בית בתוך 1-2 שנים בלבד, אומרת חברת EV הסינית.",
+    "title": "בנק יפן דגל את האינפלציה החודשית של הליבה יכול לעלות על 3% בשנת 2027, ולהגדיל את הציפיות להעלאת הריבית.",
     "body": "כותרת מתורגמת אוטומטית. המקור באנגלית בקישור.",
     "tickers": [],
     "source": {
      "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html",
-     "date": "2026-11-26"
+     "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+     "date": "2026-11-30"
     }
    },
    {
-    "title": "היזהר מתאם גבוה יותר אבל נאב גבוה תשואה אשראי בארה\"ב, מנהלי קרנות אומרים",
+    "title": "סעודיה מעבירה את חזון 2030 ומשקיעה בלחץ כלכלי וביטחוני",
     "body": "כותרת מתורגמת אוטומטית. המקור באנגלית בקישור.",
     "tickers": [],
     "source": {
      "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/11/26/mispricing-risk-fund-managers-ai-volatility.html",
-     "date": "2026-11-26"
+     "url": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
+     "date": "2026-11-28"
     }
    }
   ]
@@ -206,43 +206,43 @@ ZOZO.brief = {
  "voices": [],
  "israel": [
   {
-   "title": "ראלי אדיר בת\"א: כל המדדים הענפיים בעליות; הדולר נחלש ל-3.3",
-   "body": "",
-   "tickers": [],
-   "source": {
-    "name": "גלובס",
-    "url": "https://www.globes.co.il/news/article.aspx?did=1001565016#utm_source=RSS",
-    "date": "2026-11-26"
-   }
-  },
-  {
-   "title": "עליות חדות באירופה; ספרדי ראשון בראש ה-ECB: דה קוס יחליף את לגארד",
-   "body": "",
-   "tickers": [],
-   "source": {
-    "name": "גלובס",
-    "url": "https://www.globes.co.il/news/article.aspx?did=1001565054#utm_source=RSS",
-    "date": "2026-11-26"
-   }
-  },
-  {
-   "title": "המכירות עולות, הרווחים נשחקים: מה מלמדים דוחות חברות הנדל\"ן על מצב השוק",
-   "body": "",
-   "tickers": [],
-   "source": {
-    "name": "גלובס",
-    "url": "https://www.globes.co.il/news/article.aspx?did=1001564695#utm_source=RSS",
-    "date": "2026-11-26"
-   }
-  },
-  {
-   "title": "ההכנסות זינקו ב-172%: נופר אנרג'י עוברת לרווח - והמניה טסה ב-20%",
+   "title": "סול־ג'ל הציגה תוצאות חיוביות בניסוי בטיפול למחלת עור גנטית; המניה מזנקת ב–200% בנאסד\"ק",
    "body": "",
    "tickers": [],
    "source": {
     "name": "TheMarker",
-    "url": "https://www.themarker.com/markets/2026-11-26/ty-article/.premium/000001a2-1792-d809-adef-7ffef65f0000",
-    "date": "2026-11-26"
+    "url": "https://www.themarker.com/markets/2026-11-30/ty-article/.premium/000001a2-2cf0-d763-a5aa-6cfca66b0000",
+    "date": "2026-11-30"
+   }
+  },
+  {
+   "title": "תל אביב ננעלה בעליות; פאלו אלטו זינקה במעל 10%, בז\"א ובז\"ן צנחו",
+   "body": "",
+   "tickers": [],
+   "source": {
+    "name": "גלובס",
+    "url": "https://www.globes.co.il/news/article.aspx?did=1001565377#utm_source=RSS",
+    "date": "2026-11-30"
+   }
+  },
+  {
+   "title": "עליות בוול סטריט בהובלת מניות שבבי הזיכרון; הישראלית שמזנקת ב-200%",
+   "body": "",
+   "tickers": [],
+   "source": {
+    "name": "גלובס",
+    "url": "https://www.globes.co.il/news/article.aspx?did=1001565365#utm_source=RSS",
+    "date": "2026-11-30"
+   }
+  },
+  {
+   "title": "מורי ארקין: \"לא האמנתי שבערוב ימיי תהיה לי הצלחה כזו\"",
+   "body": "",
+   "tickers": [],
+   "source": {
+    "name": "גלובס",
+    "url": "https://www.globes.co.il/news/article.aspx?did=1001565568#utm_source=RSS",
+    "date": "2026-11-30"
    }
   }
  ],
@@ -256,12 +256,12 @@ ZOZO.brief = {
    "url": "https://techcrunch.com"
   },
   {
-   "name": "גלובס",
-   "url": "https://www.globes.co.il"
-  },
-  {
    "name": "TheMarker",
    "url": "https://www.themarker.com"
+  },
+  {
+   "name": "גלובס",
+   "url": "https://www.globes.co.il"
   },
   {
    "name": "CoinDesk",

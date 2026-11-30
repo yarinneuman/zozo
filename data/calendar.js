@@ -1,8 +1,8 @@
 /* Zozo — earnings & Fed calendar. Written automatically by tools/brief.mjs. */
 window.ZOZO = window.ZOZO || {};
 ZOZO.calendar = {
- "updatedAt": "2026-11-26T16:33:28+02:00",
- "weekOf": "2026-11-26",
+ "updatedAt": "2026-11-30T18:17:59+02:00",
+ "weekOf": "2026-11-30",
  "events": [
   {
    "at": "2026-12-01T00:00:00+03:00",
@@ -72,7 +72,7 @@ ZOZO.calendar = {
    "at": "2026-12-10T04:59:00+00:00",
    "allDay": true,
    "kind": "fed",
-   "title": "החלטת ריבית דצמבר (הימורים: החזקה 3.9%, העלאה 95.7%, הורדה 0.5%)",
+   "title": "החלטת ריבית דצמבר (הימורים: החזקה 2.2%, העלאה 97.7%, הורדה 0.3%)",
    "important": true,
    "source": {
     "name": "Polymarket",
