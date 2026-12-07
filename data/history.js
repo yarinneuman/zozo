@@ -12,7 +12,7 @@ Schema:
 */
 window.ZOZO = window.ZOZO || {};
 ZOZO.history = {
- "updatedAt": "2026-12-04T23:26:30+02:00",
+ "updatedAt": "2026-12-07T18:23:00+02:00",
  "spyNow": 728.08,
  "signals": [
   {
@@ -519,7 +519,7 @@ ZOZO.history = {
    "date": "2026-11-23",
    "entry": 354.67,
    "spyEntry": 722.29,
-   "price": 370.75,
+   "price": 371.25,
    "r1w": 2.61,
    "r1m": null,
    "r3m": null,
@@ -4343,7 +4343,7 @@ ZOZO.history = {
    "date": "2026-11-20",
    "entry": 357.71,
    "spyEntry": 689.81,
-   "price": 370.75,
+   "price": 371.25,
    "r1w": 0.26,
    "r1m": null,
    "r3m": null,
@@ -7927,7 +7927,7 @@ ZOZO.history = {
    "date": "2026-11-19",
    "entry": 357.69,
    "spyEntry": 715.87,
-   "price": 370.75,
+   "price": 371.25,
    "r1w": -1.84,
    "r1m": null,
    "r3m": null,
@@ -11911,7 +11911,7 @@ ZOZO.history = {
    "date": "2026-11-18",
    "entry": 359.91,
    "spyEntry": 730.2,
-   "price": 370.75,
+   "price": 371.25,
    "r1w": -2.25,
    "r1m": null,
    "r3m": null,
