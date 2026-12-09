@@ -1,25 +1,9 @@
 /* Zozo — earnings & Fed calendar. Written automatically by tools/brief.mjs. */
 window.ZOZO = window.ZOZO || {};
 ZOZO.calendar = {
- "updatedAt": "2026-12-08T18:02:16+02:00",
- "weekOf": "2026-12-08",
+ "updatedAt": "2026-12-09T20:33:01+02:00",
+ "weekOf": "2026-12-09",
  "events": [
-  {
-   "at": "2026-12-08T00:00:00+03:00",
-   "allDay": true,
-   "kind": "earnings",
-   "ticker": "SNPS",
-   "title": "Synopsys Inc. (דוחות רבעון)",
-   "important": false
-  },
-  {
-   "at": "2026-12-08T00:00:00+03:00",
-   "allDay": true,
-   "kind": "earnings",
-   "ticker": "AZO",
-   "title": "AutoZone Inc. (דוחות רבעון)",
-   "important": false
-  },
   {
    "at": "2026-12-09T00:00:00+03:00",
    "allDay": true,
@@ -48,7 +32,7 @@ ZOZO.calendar = {
    "at": "2026-12-10T04:59:00+00:00",
    "allDay": true,
    "kind": "fed",
-   "title": "החלטת ריבית דצמבר (הימורים: החזקה 1.3%, העלאה 98.5%, הורדה 0.3%)",
+   "title": "החלטת ריבית דצמבר (הימורים: החזקה 1.2%, העלאה 98.8%, הורדה 0.3%)",
    "important": true,
    "source": {
     "name": "Polymarket",
