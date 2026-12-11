@@ -1,17 +1,9 @@
 /* Zozo — earnings & Fed calendar. Written automatically by tools/brief.mjs. */
 window.ZOZO = window.ZOZO || {};
 ZOZO.calendar = {
- "updatedAt": "2026-12-10T22:21:01+02:00",
- "weekOf": "2026-12-10",
+ "updatedAt": "2026-12-11T23:32:03+02:00",
+ "weekOf": "2026-12-11",
  "events": [
-  {
-   "at": "2026-12-10T00:00:00+03:00",
-   "allDay": true,
-   "kind": "earnings",
-   "ticker": "COST",
-   "title": "Costco Wholesale Corporation (דוחות רבעון)",
-   "important": true
-  },
   {
    "at": "2026-12-14T00:00:00+03:00",
    "allDay": true,
@@ -19,14 +11,6 @@ ZOZO.calendar = {
    "ticker": "ORCL",
    "title": "Oracle Corporation (דוחות רבעון)",
    "important": true
-  },
-  {
-   "at": "2026-12-15T00:00:00+03:00",
-   "allDay": true,
-   "kind": "earnings",
-   "ticker": "HEI",
-   "title": "Heico Corporation (דוחות רבעון)",
-   "important": false
   },
   {
    "at": "2026-12-17T00:00:00+03:00",
@@ -64,7 +48,7 @@ ZOZO.calendar = {
    "at": "2027-01-28T04:59:00+00:00",
    "allDay": true,
    "kind": "fed",
-   "title": "החלטת ריבית ינואר (הימורים: החזקה 29.5%, העלאה 69.7%, הורדה 1.5%)",
+   "title": "החלטת ריבית ינואר (הימורים: החזקה 23.5%, העלאה 76%, הורדה 1.6%)",
    "important": true,
    "source": {
     "name": "Polymarket",
