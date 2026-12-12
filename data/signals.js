@@ -15,7 +15,7 @@ Schema:
 */
 window.ZOZO = window.ZOZO || {};
 ZOZO.signals = {
- "updatedAt": "2026-12-11T23:29:11+02:00",
+ "updatedAt": "2026-12-12T08:27:15+02:00",
  "asOf": "2026-12-11",
  "universe": "S&P 500",
  "gate": {
@@ -60,7 +60,7 @@ ZOZO.signals = {
    {
     "date": "2026-12-11",
     "open": 702.84,
-    "close": 705.36
+    "close": 705.29
    }
   ],
   "source": "Yahoo Finance"
