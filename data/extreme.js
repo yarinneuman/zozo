@@ -10,23 +10,18 @@ Schema:
 */
 window.ZOZO = window.ZOZO || {};
 ZOZO.extreme = {
- "updatedAt": "2026-12-12T08:27:15+02:00",
+ "updatedAt": "2026-12-16T08:25:25+02:00",
  "fearGreed": {
-  "score": 24.5,
+  "score": 22.1,
   "rating": "extreme fear",
-  "timestamp": "2026-12-11T23:59:50+00:00",
-  "previousClose": 24.1,
-  "oneWeekAgo": 33.7,
-  "oneMonthAgo": 35.9,
+  "timestamp": "2026-12-16T01:00:00+00:00",
+  "previousClose": 22.1,
+  "oneWeekAgo": 27.9,
+  "oneMonthAgo": 31.1,
   "source": "CNN Fear & Greed (production.dataviz.cnn.io)"
  },
  "spy": {
   "candles": [
-   {
-    "date": "2026-12-02",
-    "open": 737.95,
-    "close": 738.86
-   },
    {
     "date": "2026-12-03",
     "open": 733.1,
@@ -61,10 +56,15 @@ ZOZO.extreme = {
     "date": "2026-12-11",
     "open": 702.84,
     "close": 705.29
+   },
+   {
+    "date": "2026-12-14",
+    "open": 707.55,
+    "close": 697.43
    }
   ],
-  "streak": 0,
-  "lastClose": 705.29,
+  "streak": 1,
+  "lastClose": 697.43,
   "source": "Yahoo Finance, נרות יומיים של SPY (ימי מסחר שהסתיימו)"
  },
  "active": false,
@@ -74,28 +74,28 @@ ZOZO.extreme = {
    "score": 17.6,
    "streak": 7,
    "spyClose": 722.29,
-   "spyNow": 705.29
+   "spyNow": 697.43
   },
   {
    "date": "2026-11-20",
    "score": 18.6,
    "streak": 6,
    "spyClose": 689.81,
-   "spyNow": 705.29
+   "spyNow": 697.43
   },
   {
    "date": "2026-11-19",
    "score": 18.8,
    "streak": 5,
    "spyClose": 715.87,
-   "spyNow": 705.29
+   "spyNow": 697.43
   },
   {
    "date": "2026-11-18",
    "score": 24.5,
    "streak": 4,
    "spyClose": 730.2,
-   "spyNow": 705.29
+   "spyNow": 697.43
   }
  ]
 };
