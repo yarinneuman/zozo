@@ -2,203 +2,203 @@
 window.ZOZO = window.ZOZO || {};
 ZOZO.brief = {
  "auto": true,
- "updatedAt": "2026-12-11T23:32:03+02:00",
+ "updatedAt": "2026-12-16T17:43:20+02:00",
  "edition": "יומי",
- "headline": "ה-S&P 500 עלה 0.28%; הסקטור המוביל: <em>טכנולוגיה</em>",
- "thesis": "ה-S&P 500 עלה 0.28% ל-7,066.17, הנאסד״ק עלה 1.09% (נתוני 2026-12-11). הסקטור החזק: טכנולוגיה (+1.47%). החלש: אנרגיה (-4.59%). מדד הפחד והחמדנות של CNN: 24.5 (פחד קיצוני). רצף ימים אדומים ב-SPY: 0. התדריך נוצר אוטומטית מנתוני שוק ציבוריים, בלי ניתוח אנושי.",
+ "headline": "ה-S&P 500 עלה 0.25%; הסקטור המוביל: <em>טכנולוגיה</em>",
+ "thesis": "ה-S&P 500 עלה 0.25% ל-6,910.76, הנאסד״ק עלה 0.47% (נתוני 2026-12-16). הסקטור החזק: טכנולוגיה (+1.52%). החלש: חומרים (-1.01%). מדד הפחד והחמדנות של CNN: 22.1 (פחד קיצוני). רצף ימים אדומים ב-SPY: 2. התדריך נוצר אוטומטית מנתוני שוק ציבוריים, בלי ניתוח אנושי.",
  "bottomLine": [
-  "ה-S&P 500 עלה 0.28% ל-7,066.17, הנאסד״ק עלה 1.09% (נתוני 2026-12-11).",
-  "רוחב השוק: 1540 מניות עלו מול 1500 שירדו מתוך 3076 שנבדקו.",
-  "הסקטור החזק: טכנולוגיה (+1.47%). החלש: אנרגיה (-4.59%).",
-  "מדד הפחד והחמדנות של CNN: 24.5 (פחד קיצוני). רצף ימים אדומים ב-SPY: 0.",
-  "תשואת 10 שנים 4.88%, נפט WTI $76.96, VIX 23.29."
+  "ה-S&P 500 עלה 0.25% ל-6,910.76, הנאסד״ק עלה 0.47% (נתוני 2026-12-16).",
+  "רוחב השוק: 1096 מניות עלו מול 1933 שירדו מתוך 3066 שנבדקו.",
+  "הסקטור החזק: טכנולוגיה (+1.52%). החלש: חומרים (-1.01%).",
+  "מדד הפחד והחמדנות של CNN: 22.1 (פחד קיצוני). רצף ימים אדומים ב-SPY: 2.",
+  "תשואת 10 שנים 4.87%, נפט WTI $77.77, VIX 24.73."
  ],
  "snapshot": [
   {
    "k": "S&P 500",
-   "v": "7,066.17",
-   "c": "+0.28%",
+   "v": "6,910.76",
+   "c": "+0.25%",
    "dir": "up"
   },
   {
    "k": "נאסד״ק",
-   "v": "23,587.96",
-   "c": "+1.09%",
+   "v": "23,215.66",
+   "c": "+0.47%",
    "dir": "up"
   },
   {
    "k": "דאו ג׳ונס",
-   "v": "48,993.88",
-   "c": "−0.31%",
+   "v": "47,645.94",
+   "c": "−0.14%",
    "dir": "down"
   },
   {
    "k": "ראסל 2000",
-   "v": "2,646.16",
-   "c": "−0.26%",
+   "v": "2,582.98",
+   "c": "−0.10%",
    "dir": "down"
   },
   {
    "k": "VIX",
-   "v": "23.29",
-   "c": "−11.21%",
+   "v": "24.73",
+   "c": "−2.64%",
    "dir": "down"
   },
   {
    "k": "תשואה 10 שנים",
-   "v": "4.88%",
-   "c": "−5 נ״ב",
-   "dir": "down"
-  },
-  {
-   "k": "מדד הדולר",
-   "v": "105.48",
-   "c": "−0.18%",
-   "dir": "down"
-  },
-  {
-   "k": "נפט WTI",
-   "v": "$76.96",
-   "c": "−6.04%",
-   "dir": "down"
-  },
-  {
-   "k": "נפט ברנט",
-   "v": "$82.84",
-   "c": "−6.05%",
-   "dir": "down"
-  },
-  {
-   "k": "זהב",
-   "v": "$3,748.60",
-   "c": "+0.07%",
+   "v": "4.87%",
+   "c": "+3 נ״ב",
    "dir": "up"
   },
   {
+   "k": "מדד הדולר",
+   "v": "106.42",
+   "c": "+0.66%",
+   "dir": "up"
+  },
+  {
+   "k": "נפט WTI",
+   "v": "$77.77",
+   "c": "+2.22%",
+   "dir": "up"
+  },
+  {
+   "k": "נפט ברנט",
+   "v": "$83.82",
+   "c": "+2.49%",
+   "dir": "up"
+  },
+  {
+   "k": "זהב",
+   "v": "$3,651.20",
+   "c": "−2.32%",
+   "dir": "down"
+  },
+  {
    "k": "ביטקוין",
-   "v": "$46,694",
-   "c": "−0.39%",
+   "v": "$42,765",
+   "c": "−3.33%",
    "dir": "down"
   },
   {
    "k": "דולר/שקל",
-   "v": "3.317",
-   "c": "−0.29%",
+   "v": "3.387",
+   "c": "−0.06%",
    "dir": "down"
   },
   {
    "k": "ת״א 35",
-   "v": "4,149.39",
-   "c": "+0.86%",
+   "v": "4,219.41",
+   "c": "+0.43%",
    "dir": "up"
   }
  ],
  "changes": [
   {
    "topic": "פחד/חמדנות (יום קודם)",
-   "from": "24.1",
-   "to": "24.5"
+   "from": "22.1",
+   "to": "22.1"
   },
   {
    "topic": "פחד/חמדנות (שבוע)",
-   "from": "33.7",
-   "to": "24.5"
+   "from": "27.9",
+   "to": "22.1"
   }
  ],
  "ai": [
   {
-   "title": "SpaceX בונה חומה באורך 64 מטרים סביב מרכז הנתונים שלה. האם זה יפסיק להתלונן?",
+   "title": "מטא מוסיפה תכונות בטיחות של מתבגרים, כולל 15 דקות של אזהרות, לאחר 18B התנחלויות",
    "body": "כותרת מתורגמת אוטומטית. המקור באנגלית בקישור.",
    "tickers": [],
    "source": {
     "name": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-    "date": "2026-12-11"
+    "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+    "date": "2026-12-16"
    }
   },
   {
-   "title": "OpenAI מכריזה על GPT-6.3 Astra לאחר קבלת הפנים lukewarm למודל הקודם שלה",
+   "title": "סמסונג מעלה את ההשקעה בטקסס ל-133 מיליארד דולר, תבנה עוד שלוש פעימות שבב",
    "body": "כותרת מתורגמת אוטומטית. המקור באנגלית בקישור.",
    "tickers": [],
    "source": {
     "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
-    "date": "2026-12-11"
+    "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+    "date": "2026-12-16"
    }
   },
   {
-   "title": "SpaceX-inspired שואבת 320 מיליון דולר למרכזי נתונים מגניבים",
+   "title": "אפל מכריזה על עסקה של 8.5 מיליארד דולר עם מיקרון לזיכרון",
    "body": "כותרת מתורגמת אוטומטית. המקור באנגלית בקישור.",
    "tickers": [],
    "source": {
-    "name": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-    "date": "2026-12-11"
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+    "date": "2026-12-16"
    }
   },
   {
-   "title": "סקס, סמים ובטיחות: הבעיה עם הפצת AI",
+   "title": "אפל מתקפלת ב-Siri AI בדיוק כפי שהיא נותנת למשתמשים עוד סיבות לנסות.",
    "body": "כותרת מתורגמת אוטומטית. המקור באנגלית בקישור.",
    "tickers": [],
    "source": {
-    "name": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-    "date": "2026-12-11"
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
+    "date": "2026-12-16"
    }
   }
  ],
  "macro": {
   "fedwatch": {
    "meeting": "ינואר",
-   "cut": 1.6,
-   "hold": 23.5,
-   "hike": 76
+   "cut": 1.1,
+   "hold": 20.5,
+   "hike": 78.8
   },
   "polymarket": {
-   "cut": 1.6,
-   "hold": 23.5,
-   "hike": 76,
+   "cut": 1.1,
+   "hold": 20.5,
+   "hike": 78.8,
    "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502"
   },
   "items": [
    {
-    "title": "הממשלה אוסרת על סדרי העדיפויות של המצביעים כנושאי שחיתות מחזיקים בארה\"ב: סקר CNBC",
+    "title": "הצמיחה של יפן בנובמבר מפספסת את ההערכות, ייבוא של ציפיות.",
     "body": "כותרת מתורגמת אוטומטית. המקור באנגלית בקישור.",
     "tickers": [],
     "source": {
      "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
-     "date": "2026-12-11"
+     "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+     "date": "2026-12-16"
     }
    },
    {
-    "title": "גולובי של פד מדאיג כי האינפלציה \"מידרדרת\" Waller לוחץ על המקרה לעוד טיולים",
+    "title": "נשיא הבנק הפדרלי של ניו יורק, ויליאמס, מצביע על העלאת מחירים, מצטט את ההשפעה של AI",
     "body": "כותרת מתורגמת אוטומטית. המקור באנגלית בקישור.",
     "tickers": [],
     "source": {
      "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-     "date": "2026-12-11"
+     "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+     "date": "2026-12-15"
     }
    },
    {
-    "title": "מודלים סיניים של בינה מלאכותית מאבדים את הקרקע כמו יריבים אמריקאים שולטים על ביצועים, להתגבר על פערי עלויות",
+    "title": "שוקי החיזוי רואים סיכוי נמוך יותר של S&P 500 לסיים את השנה בשטח חיובי",
     "body": "כותרת מתורגמת אוטומטית. המקור באנגלית בקישור.",
     "tickers": [],
     "source": {
      "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
-     "date": "2026-12-11"
+     "url": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
+     "date": "2026-12-15"
     }
    },
    {
-    "title": "מחירי הצריכה בארה\"ב עולים בנובמבר, אך שיעור שנתי של 3.7%",
+    "title": "הכלכלה לא עושה את הרחוב הראשי",
     "body": "כותרת מתורגמת אוטומטית. המקור באנגלית בקישור.",
     "tickers": [],
     "source": {
      "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-     "date": "2026-12-11"
+     "url": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
+     "date": "2026-12-15"
     }
    }
   ]
@@ -206,43 +206,43 @@ ZOZO.brief = {
  "voices": [],
  "israel": [
   {
-   "title": "הבורסה ננעלה בעליות של כ-1%; מדד נפט וגז נפל",
+   "title": "מגמה מעורבת בוול סטריט; מניות השבבים מתאוששות, אבן קיסר צוללת ביותר מ-50%",
    "body": "",
    "tickers": [],
    "source": {
     "name": "גלובס",
-    "url": "https://www.globes.co.il/news/article.aspx?did=1001567072#utm_source=RSS",
-    "date": "2026-12-11"
+    "url": "https://www.globes.co.il/news/article.aspx?did=1001567670#utm_source=RSS",
+    "date": "2026-12-16"
    }
   },
   {
-   "title": "בזק מתקרבת למהלך היסטורי וצ'ק של 1.2 מיליארד שקל",
+   "title": "ת\"א 35 מתחזק בהובלת מניות השבבים, הירידות בנדל\"ן ובנפט וגז מעמיקות",
    "body": "",
    "tickers": [],
    "source": {
     "name": "גלובס",
-    "url": "https://www.globes.co.il/news/article.aspx?did=1001567142#utm_source=RSS",
-    "date": "2026-12-11"
+    "url": "https://www.globes.co.il/news/article.aspx?did=1001567620#utm_source=RSS",
+    "date": "2026-12-16"
    }
   },
   {
-   "title": "בזק הגיעה להסכמות: ההפרדה מ-yes תבוטל, בזק תיפרד לשתי חברות",
+   "title": "אקזיט בגיל 26: סלברייט רוכשת את הסטארט־אפ וטריק של שלושה יזמים ב–60 מיליון דולר",
    "body": "",
    "tickers": [],
    "source": {
     "name": "TheMarker",
-    "url": "https://www.themarker.com/markets/2026-12-11/ty-article/.highlight/000001a2-6478-dae2-a9af-6c7a5b5c0000",
-    "date": "2026-12-11"
+    "url": "https://www.themarker.com/markets/2026-12-16/ty-article/.premium/000001a2-7efe-d2a0-a7f3-7ffe191e0000",
+    "date": "2026-12-16"
    }
   },
   {
-   "title": "המסחר בבורסה בת\"א ננעל בעליות; בזק זינקה ב-5.5% בעקבות חשיפת TheMarker",
+   "title": "כך נערכים בבתי ההשקעות בישראל להמשך הטלטלות בשוק",
    "body": "",
    "tickers": [],
    "source": {
-    "name": "TheMarker",
-    "url": "https://www.themarker.com/markets/2026-12-11/ty-article-live/.premium/000001a2-63c0-d619-adb3-7fdab43e0000",
-    "date": "2026-12-11"
+    "name": "גלובס",
+    "url": "https://www.globes.co.il/news/article.aspx?did=1001567640#utm_source=RSS",
+    "date": "2026-12-16"
    }
   }
  ],

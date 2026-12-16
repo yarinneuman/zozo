@@ -1,17 +1,9 @@
 /* Zozo — earnings & Fed calendar. Written automatically by tools/brief.mjs. */
 window.ZOZO = window.ZOZO || {};
 ZOZO.calendar = {
- "updatedAt": "2026-12-11T23:32:03+02:00",
- "weekOf": "2026-12-11",
+ "updatedAt": "2026-12-16T17:43:20+02:00",
+ "weekOf": "2026-12-16",
  "events": [
-  {
-   "at": "2026-12-14T00:00:00+03:00",
-   "allDay": true,
-   "kind": "earnings",
-   "ticker": "ORCL",
-   "title": "Oracle Corporation (דוחות רבעון)",
-   "important": true
-  },
   {
    "at": "2026-12-17T00:00:00+03:00",
    "allDay": true,
@@ -48,7 +40,7 @@ ZOZO.calendar = {
    "at": "2027-01-28T04:59:00+00:00",
    "allDay": true,
    "kind": "fed",
-   "title": "החלטת ריבית ינואר (הימורים: החזקה 23.5%, העלאה 76%, הורדה 1.6%)",
+   "title": "החלטת ריבית ינואר (הימורים: החזקה 20.5%, העלאה 78.8%, הורדה 1.1%)",
    "important": true,
    "source": {
     "name": "Polymarket",
