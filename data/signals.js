@@ -15,18 +15,13 @@ Schema:
 */
 window.ZOZO = window.ZOZO || {};
 ZOZO.signals = {
- "updatedAt": "2026-12-16T17:40:18+02:00",
- "asOf": "2026-12-15",
+ "updatedAt": "2026-12-17T20:16:32+02:00",
+ "asOf": "2026-12-16",
  "universe": "S&P 500",
  "gate": {
-  "streak": 2,
+  "streak": 0,
   "met": false,
   "candles": [
-   {
-    "date": "2026-12-04",
-    "open": 734.11,
-    "close": 728.08
-   },
    {
     "date": "2026-12-07",
     "open": 724.86,
@@ -61,6 +56,11 @@ ZOZO.signals = {
     "date": "2026-12-15",
     "open": 701.15,
     "close": 688.57
+   },
+   {
+    "date": "2026-12-16",
+    "open": 691.9,
+    "close": 696.15
    }
   ],
   "source": "Yahoo Finance"
