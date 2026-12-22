@@ -12,7 +12,7 @@ Schema:
 */
 window.ZOZO = window.ZOZO || {};
 ZOZO.history = {
- "updatedAt": "2026-12-21T23:35:37+02:00",
+ "updatedAt": "2026-12-22T21:52:37+02:00",
  "spyNow": 731.48,
  "signals": [
   {
@@ -10409,7 +10409,7 @@ ZOZO.history = {
    "spyEntry": 715.87,
    "price": 48.1,
    "r1w": 2.8,
-   "r1m": -3.77,
+   "r1m": -3.76,
    "r3m": null,
    "spy1w": 1.74,
    "spy1m": 2.18,

@@ -10,13 +10,13 @@ Schema:
 */
 window.ZOZO = window.ZOZO || {};
 ZOZO.extreme = {
- "updatedAt": "2026-12-21T23:35:37+02:00",
+ "updatedAt": "2026-12-22T21:52:37+02:00",
  "fearGreed": {
-  "score": 40.1,
+  "score": 43.6,
   "rating": "fear",
-  "timestamp": "2026-12-21T21:20:01+00:00",
-  "previousClose": 38.6,
-  "oneWeekAgo": 25.8,
+  "timestamp": "2026-12-22T19:47:25+00:00",
+  "previousClose": 40.1,
+  "oneWeekAgo": 24,
   "oneMonthAgo": 18.6,
   "source": "CNN Fear & Greed (production.dataviz.cnn.io)"
  },
