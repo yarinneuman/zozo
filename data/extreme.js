@@ -10,14 +10,14 @@ Schema:
 */
 window.ZOZO = window.ZOZO || {};
 ZOZO.extreme = {
- "updatedAt": "2026-12-22T21:52:37+02:00",
+ "updatedAt": "2026-12-23T21:31:01+02:00",
  "fearGreed": {
-  "score": 43.6,
-  "rating": "fear",
-  "timestamp": "2026-12-22T19:47:25+00:00",
-  "previousClose": 40.1,
-  "oneWeekAgo": 24,
-  "oneMonthAgo": 18.6,
+  "score": 50.7,
+  "rating": "neutral",
+  "timestamp": "2026-12-23T19:20:46+00:00",
+  "previousClose": 44.1,
+  "oneWeekAgo": 28.2,
+  "oneMonthAgo": 14.9,
   "source": "CNN Fear & Greed (production.dataviz.cnn.io)"
  },
  "spy": {
